@@ -1,4 +1,4 @@
-# Hi, I'm Isha Kardile 👋
+ Hi, I'm Isha Kardile 👋
 
 🎓 BCS Computer Science Student
 
